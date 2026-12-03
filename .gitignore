@@ -1,5 +1,5 @@
 # API configuration
-frontend/config.js
+# frontend/config.js
 
 # Environment variables
 .env

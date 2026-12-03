@@ -50,7 +50,9 @@ tagButton.addEventListener("click", async function () {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
-                image: base64Image
+                image: base64Image,
+                filename: selectedFile.name,
+                contentType: selectedFile.type
             })
         });
 

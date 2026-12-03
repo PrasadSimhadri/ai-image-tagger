@@ -1,0 +1,1 @@
+const API_URL = "https://p8arxztzah.execute-api.ap-south-1.amazonaws.com/analyze";
